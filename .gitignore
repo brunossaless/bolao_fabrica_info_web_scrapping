@@ -1,0 +1,7 @@
+node_modules/
+profile/
+dashboard.html
+dashboard.png
+credentials.json
+.env
+*.log

@@ -1,0 +1,14 @@
+{
+  "name": "bolao-palpites",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automação de palpites do Bolão Copa 2026 (Elo + Poisson)",
+  "scripts": {
+    "dump": "node dump.js",
+    "run": "node run.js"
+  },
+  "dependencies": {
+    "playwright": "^1.60.0"
+  }
+}

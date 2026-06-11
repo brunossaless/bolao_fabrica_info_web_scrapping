@@ -1,0 +1,3098 @@
+[
+  {
+    "idx": 0,
+    "date": ", 11/06, 16:00",
+    "home": "México",
+    "away": "África do Sul",
+    "nInputs": 2,
+    "atual": "2-1",
+    "homeElo": 1875,
+    "awayElo": 1528,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 387,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 75.1,
+    "probDraw": 15.7,
+    "probAway": 9.2,
+    "expGoalsHome": 2.46,
+    "expGoalsAway": 0.74,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.3
+      },
+      {
+        "placar": "3-0",
+        "prob": 10.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 10
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 1,
+    "date": ", 11/06, 23:00",
+    "home": "Coréia do Sul",
+    "away": "República Tcheca",
+    "nInputs": 2,
+    "atual": "1-2",
+    "homeElo": 1758,
+    "awayElo": 1740,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 18,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 38.8,
+    "probDraw": 25.8,
+    "probAway": 35.4,
+    "expGoalsHome": 1.39,
+    "expGoalsAway": 1.31,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.3
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 2,
+    "date": ", 18/06, 13:00",
+    "home": "República Tcheca",
+    "away": "África do Sul",
+    "nInputs": 2,
+    "atual": "2-1",
+    "homeElo": 1740,
+    "awayElo": 1528,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 212,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 58.5,
+    "probDraw": 22.3,
+    "probAway": 19.2,
+    "expGoalsHome": 1.88,
+    "expGoalsAway": 0.97,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.6
+      },
+      {
+        "placar": "2-0",
+        "prob": 10.2
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 3,
+    "date": ", 18/06, 22:00",
+    "home": "México",
+    "away": "Coréia do Sul",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1875,
+    "awayElo": 1758,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 157,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 52.9,
+    "probDraw": 23.8,
+    "probAway": 23.3,
+    "expGoalsHome": 1.72,
+    "expGoalsAway": 1.06,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.3
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.7
+      },
+      {
+        "placar": "2-0",
+        "prob": 9.2
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 4,
+    "date": ", 24/06, 22:00",
+    "home": "República Tcheca",
+    "away": "México",
+    "nInputs": 2,
+    "atual": "1-2",
+    "homeElo": 1740,
+    "awayElo": 1875,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -175,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 21.9,
+    "probDraw": 23.4,
+    "probAway": 54.8,
+    "expGoalsHome": 1.03,
+    "expGoalsAway": 1.77,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.8
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.8
+      },
+      {
+        "placar": "0-2",
+        "prob": 9.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 5,
+    "date": ", 24/06, 22:00",
+    "home": "África do Sul",
+    "away": "Coréia do Sul",
+    "nInputs": 2,
+    "atual": "1-2",
+    "homeElo": 1528,
+    "awayElo": 1758,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -230,
+    "placar": "0-1",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "probHome": 17.9,
+    "probDraw": 21.7,
+    "probAway": 60.3,
+    "expGoalsHome": 0.95,
+    "expGoalsAway": 1.93,
+    "topScores": [
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "0-2",
+        "prob": 10.5
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.3
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 6,
+    "date": ", 12/06, 16:00",
+    "home": "Canadá",
+    "away": "Bósnia e Herzegovina",
+    "nInputs": 2,
+    "atual": "2-1",
+    "homeElo": 1788,
+    "awayElo": 1595,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 233,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 60.7,
+    "probDraw": 21.6,
+    "probAway": 17.7,
+    "expGoalsHome": 1.94,
+    "expGoalsAway": 0.94,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "2-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.3
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 7,
+    "date": ", 13/06, 16:00",
+    "home": "Catar",
+    "away": "Suíça",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1421,
+    "awayElo": 1894,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -473,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 6,
+    "probDraw": 12.1,
+    "probAway": 81.9,
+    "expGoalsHome": 0.65,
+    "expGoalsAway": 2.81,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 12.4
+      },
+      {
+        "placar": "0-3",
+        "prob": 11.6
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.8
+      },
+      {
+        "placar": "0-4",
+        "prob": 8.2
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 8,
+    "date": ", 18/06, 16:00",
+    "home": "Suíça",
+    "away": "Bósnia e Herzegovina",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 1894,
+    "awayElo": 1595,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 299,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 67.1,
+    "probDraw": 19.2,
+    "probAway": 13.6,
+    "expGoalsHome": 2.15,
+    "expGoalsAway": 0.85,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.5
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.8
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 9,
+    "date": ", 18/06, 19:00",
+    "home": "Canadá",
+    "away": "Catar",
+    "nInputs": 2,
+    "atual": "3-0",
+    "homeElo": 1788,
+    "awayElo": 1421,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 407,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 76.8,
+    "probDraw": 14.8,
+    "probAway": 8.4,
+    "expGoalsHome": 2.54,
+    "expGoalsAway": 0.72,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.4
+      },
+      {
+        "placar": "3-0",
+        "prob": 10.5
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 10,
+    "date": ", 24/06, 16:00",
+    "home": "Suíça",
+    "away": "Canadá",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1894,
+    "awayElo": 1788,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 66,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 43.6,
+    "probDraw": 25.5,
+    "probAway": 30.9,
+    "expGoalsHome": 1.5,
+    "expGoalsAway": 1.22,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.9
+      },
+      {
+        "placar": "2-1",
+        "prob": 9
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 11,
+    "date": ", 24/06, 16:00",
+    "home": "Bósnia e Herzegovina",
+    "away": "Catar",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1595,
+    "awayElo": 1421,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 174,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 54.7,
+    "probDraw": 23.4,
+    "probAway": 22,
+    "expGoalsHome": 1.77,
+    "expGoalsAway": 1.03,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.8
+      },
+      {
+        "placar": "2-0",
+        "prob": 9.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 12,
+    "date": ", 13/06, 19:00",
+    "home": "Brasil",
+    "away": "Marrocos",
+    "nInputs": 2,
+    "atual": "2-1",
+    "homeElo": 1991,
+    "awayElo": 1824,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 167,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 53.9,
+    "probDraw": 23.6,
+    "probAway": 22.5,
+    "expGoalsHome": 1.75,
+    "expGoalsAway": 1.04,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.8
+      },
+      {
+        "placar": "2-0",
+        "prob": 9.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 13,
+    "date": ", 13/06, 22:00",
+    "home": "Haiti",
+    "away": "Escócia",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1548,
+    "awayElo": 1782,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -234,
+    "placar": "0-1",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "probHome": 17.7,
+    "probDraw": 21.6,
+    "probAway": 60.8,
+    "expGoalsHome": 0.94,
+    "expGoalsAway": 1.94,
+    "topScores": [
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "0-2",
+        "prob": 10.6
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.2
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 14,
+    "date": ", 19/06, 19:00",
+    "home": "Escócia",
+    "away": "Marrocos",
+    "nInputs": 2,
+    "atual": "0-1",
+    "homeElo": 1782,
+    "awayElo": 1824,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -42,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 33.1,
+    "probDraw": 25.7,
+    "probAway": 41.2,
+    "expGoalsHome": 1.26,
+    "expGoalsAway": 1.44,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 9.6
+      },
+      {
+        "placar": "1-2",
+        "prob": 8.8
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 15,
+    "date": ", 19/06, 22:00",
+    "home": "Brasil",
+    "away": "Haiti",
+    "nInputs": 2,
+    "atual": "4-0",
+    "homeElo": 1991,
+    "awayElo": 1548,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 443,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 79.6,
+    "probDraw": 13.3,
+    "probAway": 7,
+    "expGoalsHome": 2.68,
+    "expGoalsAway": 0.68,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.5
+      },
+      {
+        "placar": "3-0",
+        "prob": 11.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.3
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 16,
+    "date": ", 24/06, 19:00",
+    "home": "Marrocos",
+    "away": "Haiti",
+    "nInputs": 2,
+    "atual": "3-0",
+    "homeElo": 1824,
+    "awayElo": 1548,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 276,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 64.9,
+    "probDraw": 20.1,
+    "probAway": 15,
+    "expGoalsHome": 2.07,
+    "expGoalsAway": 0.88,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 17,
+    "date": ", 24/06, 19:00",
+    "home": "Escócia",
+    "away": "Brasil",
+    "nInputs": 2,
+    "atual": "1-2",
+    "homeElo": 1782,
+    "awayElo": 1991,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -209,
+    "placar": "0-1",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "probHome": 19.4,
+    "probDraw": 22.4,
+    "probAway": 58.2,
+    "expGoalsHome": 0.98,
+    "expGoalsAway": 1.87,
+    "topScores": [
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.6
+      },
+      {
+        "placar": "0-2",
+        "prob": 10.1
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 18,
+    "date": ", 12/06, 22:00",
+    "home": "Estados Unidos",
+    "away": "Paraguai",
+    "nInputs": 2,
+    "atual": "2-1",
+    "homeElo": 1726,
+    "awayElo": 1833,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -67,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 30.8,
+    "probDraw": 25.4,
+    "probAway": 43.7,
+    "expGoalsHome": 1.22,
+    "expGoalsAway": 1.5,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-2",
+        "prob": 9
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 19,
+    "date": ", 14/06, 01:00",
+    "home": "Austrália",
+    "away": "Turquia",
+    "nInputs": 2,
+    "atual": "0-1",
+    "homeElo": 1777,
+    "awayElo": 1906,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -129,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 25.5,
+    "probDraw": 24.5,
+    "probAway": 50,
+    "expGoalsHome": 1.11,
+    "expGoalsAway": 1.65,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.6
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.5
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.6
+      },
+      {
+        "placar": "0-2",
+        "prob": 8.7
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 20,
+    "date": ", 19/06, 16:00",
+    "home": "Estados Unidos",
+    "away": "Austrália",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1726,
+    "awayElo": 1777,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -11,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 36,
+    "probDraw": 25.8,
+    "probAway": 38.2,
+    "expGoalsHome": 1.33,
+    "expGoalsAway": 1.37,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 9.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.9
+      },
+      {
+        "placar": "1-2",
+        "prob": 8.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 21,
+    "date": ", 20/06, 01:00",
+    "home": "Turquia",
+    "away": "Paraguai",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1906,
+    "awayElo": 1833,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 73,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 44.3,
+    "probDraw": 25.4,
+    "probAway": 30.3,
+    "expGoalsHome": 1.51,
+    "expGoalsAway": 1.21,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12
+      },
+      {
+        "placar": "1-0",
+        "prob": 10
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 22,
+    "date": ", 25/06, 23:00",
+    "home": "Paraguai",
+    "away": "Austrália",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 1833,
+    "awayElo": 1777,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 56,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 42.6,
+    "probDraw": 25.6,
+    "probAway": 31.8,
+    "expGoalsHome": 1.47,
+    "expGoalsAway": 1.24,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.9
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.2
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 23,
+    "date": ", 25/06, 23:00",
+    "home": "Turquia",
+    "away": "Estados Unidos",
+    "nInputs": 2,
+    "atual": "1-2",
+    "homeElo": 1906,
+    "awayElo": 1726,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 140,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 51.2,
+    "probDraw": 24.2,
+    "probAway": 24.6,
+    "expGoalsHome": 1.68,
+    "expGoalsAway": 1.09,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.5
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.6
+      },
+      {
+        "placar": "2-0",
+        "prob": 8.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 24,
+    "date": ", 14/06, 14:00",
+    "home": "Alemanha",
+    "away": "Curaçao",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1925,
+    "awayElo": 1434,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 491,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 83.1,
+    "probDraw": 11.4,
+    "probAway": 5.4,
+    "expGoalsHome": 2.89,
+    "expGoalsAway": 0.63,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.4
+      },
+      {
+        "placar": "3-0",
+        "prob": 11.9
+      },
+      {
+        "placar": "4-0",
+        "prob": 8.6
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.6
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 25,
+    "date": ", 14/06, 20:00",
+    "home": "Costa do Marfim",
+    "away": "Equador",
+    "nInputs": 2,
+    "atual": "0-1",
+    "homeElo": 1695,
+    "awayElo": 1935,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -240,
+    "placar": "0-1",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "probHome": 17.3,
+    "probDraw": 21.4,
+    "probAway": 61.4,
+    "expGoalsHome": 0.93,
+    "expGoalsAway": 1.96,
+    "topScores": [
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "0-2",
+        "prob": 10.7
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.1
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 26,
+    "date": ", 20/06, 17:00",
+    "home": "Alemanha",
+    "away": "Costa do Marfim",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 1925,
+    "awayElo": 1695,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 230,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 60.3,
+    "probDraw": 21.7,
+    "probAway": 17.9,
+    "expGoalsHome": 1.93,
+    "expGoalsAway": 0.95,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "2-0",
+        "prob": 10.5
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.3
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 27,
+    "date": ", 20/06, 21:00",
+    "home": "Equador",
+    "away": "Curaçao",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1935,
+    "awayElo": 1434,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 501,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 83.8,
+    "probDraw": 11,
+    "probAway": 5.1,
+    "expGoalsHome": 2.93,
+    "expGoalsAway": 0.62,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.3
+      },
+      {
+        "placar": "3-0",
+        "prob": 12
+      },
+      {
+        "placar": "4-0",
+        "prob": 8.8
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 28,
+    "date": ", 25/06, 17:00",
+    "home": "Curaçao",
+    "away": "Costa do Marfim",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1434,
+    "awayElo": 1695,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -261,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 15.9,
+    "probDraw": 20.6,
+    "probAway": 63.4,
+    "expGoalsHome": 0.9,
+    "expGoalsAway": 2.02,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 29,
+    "date": ", 25/06, 17:00",
+    "home": "Equador",
+    "away": "Alemanha",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1935,
+    "awayElo": 1925,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 10,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 38.1,
+    "probDraw": 25.8,
+    "probAway": 36.1,
+    "expGoalsHome": 1.37,
+    "expGoalsAway": 1.33,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.9
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 30,
+    "date": ", 14/06, 17:00",
+    "home": "Holanda",
+    "away": "Japão",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1955,
+    "awayElo": 1906,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 49,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 41.9,
+    "probDraw": 25.6,
+    "probAway": 32.5,
+    "expGoalsHome": 1.46,
+    "expGoalsAway": 1.25,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.9
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.3
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 31,
+    "date": ", 14/06, 23:00",
+    "home": "Suécia",
+    "away": "Tunísia",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1712,
+    "awayElo": 1628,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 84,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 45.4,
+    "probDraw": 25.2,
+    "probAway": 29.3,
+    "expGoalsHome": 1.54,
+    "expGoalsAway": 1.19,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.1
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 7.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 32,
+    "date": ", 20/06, 14:00",
+    "home": "Holanda",
+    "away": "Suécia",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 1955,
+    "awayElo": 1712,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 243,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 61.7,
+    "probDraw": 21.3,
+    "probAway": 17.1,
+    "expGoalsHome": 1.97,
+    "expGoalsAway": 0.93,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "2-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.1
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 33,
+    "date": ", 21/06, 01:00",
+    "home": "Tunísia",
+    "away": "Japão",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1628,
+    "awayElo": 1906,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -278,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 14.9,
+    "probDraw": 20,
+    "probAway": 65.1,
+    "expGoalsHome": 0.88,
+    "expGoalsAway": 2.08,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.8
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.5
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 34,
+    "date": ", 25/06, 20:00",
+    "home": "Japão",
+    "away": "Suécia",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 1906,
+    "awayElo": 1712,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 194,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 56.7,
+    "probDraw": 22.8,
+    "probAway": 20.5,
+    "expGoalsHome": 1.82,
+    "expGoalsAway": 1,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.8
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.8
+      },
+      {
+        "placar": "2-0",
+        "prob": 9.9
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 35,
+    "date": ", 25/06, 20:00",
+    "home": "Tunísia",
+    "away": "Holanda",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1628,
+    "awayElo": 1955,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -327,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 12.1,
+    "probDraw": 18.1,
+    "probAway": 69.8,
+    "expGoalsHome": 0.81,
+    "expGoalsAway": 2.24,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.8
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.6
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.6
+      },
+      {
+        "placar": "0-3",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 36,
+    "date": ", 15/06, 16:00",
+    "home": "Bélgica",
+    "away": "Egito",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1866,
+    "awayElo": 1696,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 170,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 54.2,
+    "probDraw": 23.5,
+    "probAway": 22.3,
+    "expGoalsHome": 1.76,
+    "expGoalsAway": 1.04,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.8
+      },
+      {
+        "placar": "2-0",
+        "prob": 9.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 37,
+    "date": ", 15/06, 22:00",
+    "home": "Irã",
+    "away": "Nova Zelândia",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 1772,
+    "awayElo": 1562,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 210,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 58.3,
+    "probDraw": 22.3,
+    "probAway": 19.3,
+    "expGoalsHome": 1.87,
+    "expGoalsAway": 0.97,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.6
+      },
+      {
+        "placar": "2-0",
+        "prob": 10.2
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 38,
+    "date": ", 21/06, 16:00",
+    "home": "Bélgica",
+    "away": "Irã",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1866,
+    "awayElo": 1772,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 94,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 46.5,
+    "probDraw": 25.1,
+    "probAway": 28.5,
+    "expGoalsHome": 1.56,
+    "expGoalsAway": 1.17,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.9
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.2
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.3
+      },
+      {
+        "placar": "2-0",
+        "prob": 8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 39,
+    "date": ", 21/06, 22:00",
+    "home": "Nova Zelândia",
+    "away": "Egito",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1562,
+    "awayElo": 1696,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -134,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 25.1,
+    "probDraw": 24.4,
+    "probAway": 50.5,
+    "expGoalsHome": 1.1,
+    "expGoalsAway": 1.66,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.6
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.5
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.6
+      },
+      {
+        "placar": "0-2",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 40,
+    "date": ", 27/06, 00:00",
+    "home": "Nova Zelândia",
+    "away": "Bélgica",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1562,
+    "awayElo": 1866,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -304,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 13.4,
+    "probDraw": 19,
+    "probAway": 67.6,
+    "expGoalsHome": 0.84,
+    "expGoalsAway": 2.16,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.6
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.7
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.8
+      },
+      {
+        "placar": "1-1",
+        "prob": 9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 41,
+    "date": ", 27/06, 00:00",
+    "home": "Egito",
+    "away": "Irã",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1696,
+    "awayElo": 1772,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -76,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 30,
+    "probDraw": 25.3,
+    "probAway": 44.6,
+    "expGoalsHome": 1.2,
+    "expGoalsAway": 1.52,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12
+      },
+      {
+        "placar": "0-1",
+        "prob": 10
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 7.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 42,
+    "date": ", 15/06, 13:00",
+    "home": "Espanha",
+    "away": "Cabo Verde",
+    "nInputs": 2,
+    "atual": "3-0",
+    "homeElo": 2160,
+    "awayElo": 1578,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 582,
+    "placar": "3-0",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "probHome": 88.6,
+    "probDraw": 8,
+    "probAway": 3.2,
+    "expGoalsHome": 3.33,
+    "expGoalsAway": 0.55,
+    "topScores": [
+      {
+        "placar": "3-0",
+        "prob": 12.7
+      },
+      {
+        "placar": "2-0",
+        "prob": 11.5
+      },
+      {
+        "placar": "4-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "5-0",
+        "prob": 7.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 43,
+    "date": ", 15/06, 19:00",
+    "home": "Arábia Saudita",
+    "away": "Uruguai",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1576,
+    "awayElo": 1892,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -316,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 12.7,
+    "probDraw": 18.6,
+    "probAway": 68.7,
+    "expGoalsHome": 0.83,
+    "expGoalsAway": 2.2,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.7
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.6
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.7
+      },
+      {
+        "placar": "1-1",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 44,
+    "date": ", 21/06, 13:00",
+    "home": "Espanha",
+    "away": "Arábia Saudita",
+    "nInputs": 2,
+    "atual": "3-0",
+    "homeElo": 2160,
+    "awayElo": 1576,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 584,
+    "placar": "3-0",
+    "score": {
+      "home": 3,
+      "away": 0
+    },
+    "probHome": 88.7,
+    "probDraw": 7.9,
+    "probAway": 3.1,
+    "expGoalsHome": 3.34,
+    "expGoalsAway": 0.55,
+    "topScores": [
+      {
+        "placar": "3-0",
+        "prob": 12.7
+      },
+      {
+        "placar": "2-0",
+        "prob": 11.5
+      },
+      {
+        "placar": "4-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "5-0",
+        "prob": 7.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 45,
+    "date": ", 21/06, 19:00",
+    "home": "Uruguai",
+    "away": "Cabo Verde",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1892,
+    "awayElo": 1578,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 314,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 68.5,
+    "probDraw": 18.6,
+    "probAway": 12.8,
+    "expGoalsHome": 2.2,
+    "expGoalsAway": 0.83,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.7
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.7
+      },
+      {
+        "placar": "1-1",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 46,
+    "date": ", 26/06, 21:00",
+    "home": "Cabo Verde",
+    "away": "Arábia Saudita",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1578,
+    "awayElo": 1576,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 2,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 37.3,
+    "probDraw": 25.8,
+    "probAway": 36.9,
+    "expGoalsHome": 1.35,
+    "expGoalsAway": 1.35,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 9
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.3
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 47,
+    "date": ", 26/06, 21:00",
+    "home": "Uruguai",
+    "away": "Espanha",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1892,
+    "awayElo": 2160,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -268,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 15.5,
+    "probDraw": 20.4,
+    "probAway": 64.1,
+    "expGoalsHome": 0.89,
+    "expGoalsAway": 2.05,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.7
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 48,
+    "date": ", 16/06, 16:00",
+    "home": "França",
+    "away": "Senegal",
+    "nInputs": 2,
+    "atual": "1-0",
+    "homeElo": 2081,
+    "awayElo": 1867,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 214,
+    "placar": "1-0",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "probHome": 58.7,
+    "probDraw": 22.2,
+    "probAway": 19,
+    "expGoalsHome": 1.88,
+    "expGoalsAway": 0.97,
+    "topScores": [
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.5
+      },
+      {
+        "placar": "2-0",
+        "prob": 10.2
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 49,
+    "date": ", 16/06, 19:00",
+    "home": "Iraque",
+    "away": "Noruega",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1607,
+    "awayElo": 1914,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -307,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 13.2,
+    "probDraw": 18.9,
+    "probAway": 67.9,
+    "expGoalsHome": 0.84,
+    "expGoalsAway": 2.17,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.6
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.7
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.7
+      },
+      {
+        "placar": "1-1",
+        "prob": 9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 50,
+    "date": ", 22/06, 18:00",
+    "home": "França",
+    "away": "Iraque",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 2081,
+    "awayElo": 1607,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 474,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 81.9,
+    "probDraw": 12,
+    "probAway": 6,
+    "expGoalsHome": 2.81,
+    "expGoalsAway": 0.65,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.4
+      },
+      {
+        "placar": "3-0",
+        "prob": 11.7
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.8
+      },
+      {
+        "placar": "4-0",
+        "prob": 8.2
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 51,
+    "date": ", 22/06, 21:00",
+    "home": "Noruega",
+    "away": "Senegal",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1914,
+    "awayElo": 1867,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 47,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 41.7,
+    "probDraw": 25.6,
+    "probAway": 32.7,
+    "expGoalsHome": 1.45,
+    "expGoalsAway": 1.26,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.7
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.8
+      },
+      {
+        "placar": "0-1",
+        "prob": 8.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 52,
+    "date": ", 26/06, 16:00",
+    "home": "Senegal",
+    "away": "Iraque",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1867,
+    "awayElo": 1607,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 260,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 63.3,
+    "probDraw": 20.7,
+    "probAway": 16,
+    "expGoalsHome": 2.02,
+    "expGoalsAway": 0.9,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.9
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 53,
+    "date": ", 26/06, 16:00",
+    "home": "Noruega",
+    "away": "França",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1914,
+    "awayElo": 2081,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -167,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 22.5,
+    "probDraw": 23.6,
+    "probAway": 53.9,
+    "expGoalsHome": 1.04,
+    "expGoalsAway": 1.75,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.7
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.8
+      },
+      {
+        "placar": "0-2",
+        "prob": 9.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 54,
+    "date": ", 16/06, 22:00",
+    "home": "Argentina",
+    "away": "Argélia",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 2114,
+    "awayElo": 1760,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 354,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 72.2,
+    "probDraw": 17,
+    "probAway": 10.8,
+    "expGoalsHome": 2.34,
+    "expGoalsAway": 0.78,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.4
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.4
+      },
+      {
+        "placar": "3-0",
+        "prob": 9.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 55,
+    "date": ", 17/06, 01:00",
+    "home": "Áustria",
+    "away": "Jordânia",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1830,
+    "awayElo": 1680,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 150,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 52.2,
+    "probDraw": 24,
+    "probAway": 23.8,
+    "expGoalsHome": 1.7,
+    "expGoalsAway": 1.07,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.4
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.7
+      },
+      {
+        "placar": "2-0",
+        "prob": 9.1
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 56,
+    "date": ", 22/06, 14:00",
+    "home": "Argentina",
+    "away": "Áustria",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 2114,
+    "awayElo": 1830,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 284,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 65.7,
+    "probDraw": 19.8,
+    "probAway": 14.5,
+    "expGoalsHome": 2.1,
+    "expGoalsAway": 0.87,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.3
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.8
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 57,
+    "date": ", 23/06, 00:00",
+    "home": "Jordânia",
+    "away": "Argélia",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1680,
+    "awayElo": 1760,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -80,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 29.7,
+    "probDraw": 25.3,
+    "probAway": 45,
+    "expGoalsHome": 1.19,
+    "expGoalsAway": 1.53,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.1
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 7.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 58,
+    "date": ", 27/06, 23:00",
+    "home": "Argélia",
+    "away": "Áustria",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1760,
+    "awayElo": 1830,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -70,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 30.6,
+    "probDraw": 25.4,
+    "probAway": 44,
+    "expGoalsHome": 1.21,
+    "expGoalsAway": 1.5,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 10
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 59,
+    "date": ", 27/06, 23:00",
+    "home": "Jordânia",
+    "away": "Argentina",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1680,
+    "awayElo": 2114,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -434,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 7.3,
+    "probDraw": 13.7,
+    "probAway": 78.9,
+    "expGoalsHome": 0.69,
+    "expGoalsAway": 2.65,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 12.5
+      },
+      {
+        "placar": "0-3",
+        "prob": 11
+      },
+      {
+        "placar": "0-1",
+        "prob": 9.4
+      },
+      {
+        "placar": "1-2",
+        "prob": 8.6
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 60,
+    "date": ", 17/06, 14:00",
+    "home": "Portugal",
+    "away": "RD do Congo",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1984,
+    "awayElo": 1661,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 323,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 69.4,
+    "probDraw": 18.3,
+    "probAway": 12.3,
+    "expGoalsHome": 2.23,
+    "expGoalsAway": 0.82,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.8
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.7
+      },
+      {
+        "placar": "3-0",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 61,
+    "date": ", 17/06, 23:00",
+    "home": "Uzbequistão",
+    "away": "Colômbia",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1714,
+    "awayElo": 1977,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -263,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 15.8,
+    "probDraw": 20.6,
+    "probAway": 63.6,
+    "expGoalsHome": 0.9,
+    "expGoalsAway": 2.03,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 62,
+    "date": ", 23/06, 14:00",
+    "home": "Portugal",
+    "away": "Uzbequistão",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1984,
+    "awayElo": 1714,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 270,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 64.3,
+    "probDraw": 20.3,
+    "probAway": 15.4,
+    "expGoalsHome": 2.05,
+    "expGoalsAway": 0.89,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.1
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.8
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.6
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 63,
+    "date": ", 23/06, 23:00",
+    "home": "Colômbia",
+    "away": "RD do Congo",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1977,
+    "awayElo": 1661,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 316,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 68.7,
+    "probDraw": 18.6,
+    "probAway": 12.7,
+    "expGoalsHome": 2.2,
+    "expGoalsAway": 0.83,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 11.7
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.6
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.7
+      },
+      {
+        "placar": "1-1",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 64,
+    "date": ", 27/06, 20:30",
+    "home": "Colômbia",
+    "away": "Portugal",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1977,
+    "awayElo": 1984,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -7,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 36.4,
+    "probDraw": 25.8,
+    "probAway": 37.8,
+    "expGoalsHome": 1.34,
+    "expGoalsAway": 1.36,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.2
+      },
+      {
+        "placar": "0-1",
+        "prob": 9.2
+      },
+      {
+        "placar": "1-0",
+        "prob": 9
+      },
+      {
+        "placar": "1-2",
+        "prob": 8.4
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 65,
+    "date": ", 27/06, 20:30",
+    "home": "RD do Congo",
+    "away": "Uzbequistão",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 1661,
+    "awayElo": 1714,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -53,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 32.1,
+    "probDraw": 25.6,
+    "probAway": 42.3,
+    "expGoalsHome": 1.24,
+    "expGoalsAway": 1.47,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 12.1
+      },
+      {
+        "placar": "0-1",
+        "prob": 9.8
+      },
+      {
+        "placar": "1-2",
+        "prob": 8.9
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.3
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 66,
+    "date": ", 17/06, 17:00",
+    "home": "Inglaterra",
+    "away": "Croácia",
+    "nInputs": 2,
+    "atual": "1-1",
+    "homeElo": 2020,
+    "awayElo": 1930,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 90,
+    "placar": "1-1",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "probHome": 46,
+    "probDraw": 25.1,
+    "probAway": 28.8,
+    "expGoalsHome": 1.55,
+    "expGoalsAway": 1.17,
+    "topScores": [
+      {
+        "placar": "1-1",
+        "prob": 11.9
+      },
+      {
+        "placar": "1-0",
+        "prob": 10.2
+      },
+      {
+        "placar": "2-1",
+        "prob": 9.3
+      },
+      {
+        "placar": "2-0",
+        "prob": 7.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 67,
+    "date": ", 17/06, 20:00",
+    "home": "Gana",
+    "away": "Panamá",
+    "nInputs": 2,
+    "atual": "0-1",
+    "homeElo": 1510,
+    "awayElo": 1730,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -220,
+    "placar": "0-1",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "probHome": 18.6,
+    "probDraw": 22,
+    "probAway": 59.3,
+    "expGoalsHome": 0.96,
+    "expGoalsAway": 1.9,
+    "topScores": [
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.5
+      },
+      {
+        "placar": "0-2",
+        "prob": 10.3
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 68,
+    "date": ", 23/06, 17:00",
+    "home": "Inglaterra",
+    "away": "Gana",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 2020,
+    "awayElo": 1510,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 510,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 84.4,
+    "probDraw": 10.6,
+    "probAway": 4.9,
+    "expGoalsHome": 2.98,
+    "expGoalsAway": 0.61,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.2
+      },
+      {
+        "placar": "3-0",
+        "prob": 12.1
+      },
+      {
+        "placar": "4-0",
+        "prob": 9
+      },
+      {
+        "placar": "1-0",
+        "prob": 8.2
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 69,
+    "date": ", 23/06, 20:00",
+    "home": "Panamá",
+    "away": "Croácia",
+    "nInputs": 2,
+    "atual": "0-1",
+    "homeElo": 1730,
+    "awayElo": 1930,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -200,
+    "placar": "0-1",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "probHome": 20,
+    "probDraw": 22.7,
+    "probAway": 57.3,
+    "expGoalsHome": 0.99,
+    "expGoalsAway": 1.84,
+    "topScores": [
+      {
+        "placar": "0-1",
+        "prob": 10.9
+      },
+      {
+        "placar": "1-1",
+        "prob": 10.7
+      },
+      {
+        "placar": "0-2",
+        "prob": 10
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.9
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 70,
+    "date": ", 27/06, 18:00",
+    "home": "Panamá",
+    "away": "Inglaterra",
+    "nInputs": 2,
+    "atual": "0-2",
+    "homeElo": 1730,
+    "awayElo": 2020,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": -290,
+    "placar": "0-2",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "probHome": 14.2,
+    "probDraw": 19.6,
+    "probAway": 66.3,
+    "expGoalsHome": 0.86,
+    "expGoalsAway": 2.12,
+    "topScores": [
+      {
+        "placar": "0-2",
+        "prob": 11.4
+      },
+      {
+        "placar": "0-1",
+        "prob": 10.8
+      },
+      {
+        "placar": "1-2",
+        "prob": 9.8
+      },
+      {
+        "placar": "1-1",
+        "prob": 9.3
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  },
+  {
+    "idx": 71,
+    "date": ", 27/06, 18:00",
+    "home": "Croácia",
+    "away": "Gana",
+    "nInputs": 2,
+    "atual": "2-0",
+    "homeElo": 1930,
+    "awayElo": 1510,
+    "homeFound": true,
+    "awayFound": true,
+    "diffElo": 420,
+    "placar": "2-0",
+    "score": {
+      "home": 2,
+      "away": 0
+    },
+    "probHome": 77.8,
+    "probDraw": 14.3,
+    "probAway": 7.9,
+    "expGoalsHome": 2.59,
+    "expGoalsAway": 0.7,
+    "topScores": [
+      {
+        "placar": "2-0",
+        "prob": 12.4
+      },
+      {
+        "placar": "3-0",
+        "prob": 10.7
+      },
+      {
+        "placar": "1-0",
+        "prob": 9.6
+      },
+      {
+        "placar": "2-1",
+        "prob": 8.8
+      }
+    ],
+    "editavel": true,
+    "acao": ""
+  }
+]
